@@ -1,0 +1,58 @@
+{
+  "alphabet": "0123456789-#",
+  "versions": [
+    {
+      "rules": [
+        {
+          "id": "shop",
+          "priority": 20,
+          "parts": [
+            "4",
+            "[0-9]",
+            "-",
+            "[0-9]"
+          ],
+          "owner": "shop",
+          "dropParts": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "rules": [
+        {
+          "id": "shop",
+          "priority": 20,
+          "parts": [
+            "4",
+            "[0-9]",
+            "-",
+            "[0-9]"
+          ],
+          "owner": "shop",
+          "dropParts": [
+            2
+          ]
+        },
+        {
+          "id": "desk",
+          "priority": 20,
+          "parts": [
+            "4",
+            "2",
+            "-",
+            "[7-9]"
+          ],
+          "owner": "desk",
+          "dropParts": []
+        }
+      ]
+    }
+  ],
+  "examples": [
+    "42-7",
+    "43-1",
+    "#4"
+  ]
+}
